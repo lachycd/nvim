@@ -1,0 +1,10 @@
+# .gitignore
+
+# Health check output
+checkhealth.txt
+
+# Undo history
+undo/
+
+.DS_Store
+
